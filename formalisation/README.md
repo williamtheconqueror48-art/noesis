@@ -77,6 +77,26 @@ lists and interpretation notes are in the code and in
    knowledge-of-ignorance consistency, oracle superlative
    only conditional on an explicit bridge; countermodel
    without it.
+
+   **Modelling correction (12 Dec 2026).** The first published
+   version modelled knowledge-that over bare propositions
+   (`KnowsThat : Person → Prop → Prop`). A reader on X found
+   within an hour of publication that Lean's `propext`
+   identifies any two true propositions, so knowing one truth
+   (e.g. that he does not know) made Socrates know every
+   truth — the coarse-grained-propositions collapse. Contents
+   are now intensions (`World → Prop`), matter-knowledge is
+   world-indexed (`KnowsAt`), and factivity is stated at the
+   actual world (`KnowsThat p φ → φ actual`), adopting the
+   reader's suggested direction. The file proves both sides:
+   `coarse_grained_model_collapses` (the old model really did
+   collapse) and `intensional_model_does_not_collapse` (two
+   contents true at the actual world, one known, one not).
+   Other files were checked for the same pattern: Crito's
+   `Ought`/`Permissible` range over actions, not propositions
+   (documented in-file), and no other core or statement file
+   has a bare-`Prop` attitude. Proved-core count unchanged:
+   the correction restates one core, it does not add one.
 3. **Aristotle — syllogistic** (`Noesis/Cores/Aristotle.lean`):
    Barbara, Celarent, Darii, Ferio; Darapti/conversion only
    with non-empty term, countermodel without (existential

@@ -52,7 +52,12 @@ variable {Wrong : Agent → Action → Prop}
 variable {Permissible : Agent → Action → Prop}
 
 /- `Ought a x`: `a` ought to do `x`. Used only in the corollary,
-    under explicit INTERPRETATION bridge premises. -/
+    under explicit INTERPRETATION bridge premises.
+    Note (12 Dec 2026): `Ought` and `Permissible` range over
+    actions, not bare propositions, so the `propext` collapse
+    that broke the first Apology model (see Apology.lean,
+    "Modelling correction") does not apply here — distinct
+    actions are not identified by propositional extensionality. -/
 variable {Ought : Agent → Action → Prop}
 
 /- `AgreedToObeyOrPersuade a`: `a` has entered the implied

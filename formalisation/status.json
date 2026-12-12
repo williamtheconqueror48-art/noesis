@@ -90,18 +90,20 @@
    "premises": [
     "both ignorant of the matter (21d)",
     "Socrates does not think he knows; pretender thinks he knows (21d)",
-    "INTERPRETATION: factivity of knowledge-that",
+    "INTERPRETATION: factivity of knowledge-that at the actual world; contents are intensions (World → Prop), corrected 12 Dec 2026 after a reader found the coarse-grained propext collapse",
     "artisans know craft, pretend on high matters (22d-e)",
     "INTERPRETATION bridge: recognised ignorance not outranked (23b reading)"
    ],
    "conclusion": "Socratic advantage on the matter; domain-relative, no global superiority; oracle superlative only conditional on bridge.",
-   "notes": "Consistency model for knows-that-he-does-not-know; countermodel: advantage alone consistent with pretender wiser overall.",
+   "notes": "Consistency model for knows-that-he-does-not-know; countermodel: advantage alone consistent with pretender wiser overall. Modelling correction 12 Dec 2026: knowledge-that originally ranged over bare Prop, so propext made Socrates know every true proposition (found by a reader on X within an hour of publication). Contents are now intensions indexed by worlds, factivity at the actual world; coarse_grained_model_collapses proves the old model collapsed, intensional_model_does_not_collapse witnesses two actual truths, one known, one not.",
    "theorems": [
     "Noesis.Apology.slight_advantage",
     "Noesis.Apology.pretender_does_not_know_that_he_knows",
     "Noesis.Apology.knows_ignorance_excludes_knowing",
     "Noesis.Apology.advantage_is_domain_relative",
     "Noesis.Apology.pretender_not_wiser_given_bridge",
+    "Noesis.Apology.coarse_grained_model_collapses",
+    "Noesis.Apology.intensional_model_does_not_collapse",
     "Noesis.Apology.knowledge_of_ignorance_consistent",
     "Noesis.Apology.advantage_alone_does_not_yield_oracle"
    ]
