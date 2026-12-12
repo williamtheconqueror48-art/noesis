@@ -1,0 +1,116 @@
+{
+  "snapshotDate": "2026-12-12",
+  "philosophers": 634,
+  "corpusRows": 1334,
+  "corpusStatuses": {
+    "ARCHIVED_TEXT": 592,
+    "METADATA_ONLY_COPYRIGHT": 472,
+    "NO_LAWFUL_EDITION_FOUND": 210,
+    "LOST_OR_FRAGMENTARY": 34,
+    "ARCHIVED_HTML": 15,
+    "ARCHIVED_PDF": 10,
+    "WALL": 1
+  },
+  "archived": 617,
+  "translationStatuses": {
+    "not_applicable_metadata_only": 402,
+    "untranslated_original_only": 263,
+    "translation_archived": 237,
+    "original_archived": 219,
+    "translation_in_copyright": 139,
+    "unknown": 74
+  },
+  "types": {
+    "argument": 418,
+    "rule-system": 102,
+    "formal-system": 71,
+    "dialogue-argument": 43
+  },
+  "loads": {
+    "medium": 290,
+    "high": 270,
+    "low": 74
+  },
+  "eras": {
+    "1901–present": 161,
+    "1–1000": 109,
+    "1801–1900": 108,
+    "1001–1500": 91,
+    "1501–1800": 88,
+    "500–1 BCE": 58,
+    "Before 500 BCE": 18,
+    "Unknown": 1
+  },
+  "blocs": [
+    {
+      "bloc": "Ancient Mediterranean",
+      "color": "#b58900",
+      "count": 73
+    },
+    {
+      "bloc": "South Asia",
+      "color": "#d95d26",
+      "count": 95
+    },
+    {
+      "bloc": "East Asia",
+      "color": "#b23a48",
+      "count": 74
+    },
+    {
+      "bloc": "Southeast Asia & Pacific",
+      "color": "#17877b",
+      "count": 26
+    },
+    {
+      "bloc": "Islamic & West Asian world",
+      "color": "#2563a8",
+      "count": 67
+    },
+    {
+      "bloc": "Africa",
+      "color": "#6c4ab0",
+      "count": 33
+    },
+    {
+      "bloc": "Europe",
+      "color": "#3f4a6b",
+      "count": 209
+    },
+    {
+      "bloc": "North America",
+      "color": "#4c956c",
+      "count": 35
+    },
+    {
+      "bloc": "Latin America & Caribbean",
+      "color": "#c94f7c",
+      "count": 22
+    }
+  ],
+  "inGreatest500": 500,
+  "inFormalisationMap": 500,
+  "argumentCount": 1822,
+  "keyTextCount": 1334,
+  "formalisation": {
+    "present": true,
+    "source": "formalisation/status.json",
+    "snapshotDate": "2026-12-12",
+    "toolchain": "Lean 4.36.0 via elan 4.5.0; lean-toolchain pinned leanprover/lean4:v4.36.0; no Mathlib, no external dependencies",
+    "counts": {
+      "proved": 13,
+      "statement": 7,
+      "pending": 1805
+    },
+    "philosophersByStatus": {
+      "proved": 12,
+      "statement": 7,
+      "pending": 615
+    },
+    "provedCoreCount": 13,
+    "checked": true,
+    "argumentsIdentified": 1825,
+    "datasetArguments": 1822,
+    "extraArguments": 3
+  }
+}
