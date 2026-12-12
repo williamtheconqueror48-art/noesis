@@ -3,13 +3,11 @@
 634 philosophers, their texts accounted for, their arguments mapped for
 formalisation in Lean — presented as a circular library, not a timeline.
 
-![The circular library — all 634 philosophers](docs/screenshot-desktop-library.png)
+![NOESIS live — 634 philosophers, their arguments made checkable](docs/screenshot.png)
 
-*Interim local screenshots (desktop hero, desktop library, mobile library)
-live in `docs/`. Coordinator: replace with the final live screenshot at
-deploy. Repository: https://github.com/williamtheconqueror48-art/noesis —
-set `NEXT_PUBLIC_SITE_URL` to the live origin so og/twitter images resolve
-absolutely.*
+*Live: https://noesis-xi.vercel.app · Repository:
+https://github.com/williamtheconqueror48-art/noesis · Circular-library and
+mobile screenshots also live in `docs/`.*
 
 ## Run it
 
