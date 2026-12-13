@@ -1,5 +1,6 @@
 import './globals.css';
 import summary from '../data/summary.json';
+import { Analytics } from '@vercel/analytics/next';
 
 export const metadata = {
   // Coordinator: set NEXT_PUBLIC_SITE_URL to the live origin at deploy so
@@ -68,6 +69,7 @@ export default function RootLayout({ children }) {
             </p>
           </div>
         </footer>
+        <Analytics />
       </body>
     </html>
   );
